@@ -13,3 +13,7 @@ Thank you for contributing to **FieldCraft**!
    npm run build
    backend/.venv/bin/python -m unittest backend/test_api.py
    ```
+
+## Form Ergonomics Checklist
+
+- Verify `field-sizing: content` and `:user-invalid` rules emit in CSS and Tailwind v4.
