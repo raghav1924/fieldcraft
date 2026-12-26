@@ -1,0 +1,40 @@
+import type { FieldConfig } from "./fieldEngine";
+
+export const BUILTIN_FIELDS: FieldConfig[] = [
+  {
+    id: "ai-prompt-composer",
+    name: "Auto-Grow Prompt Composer",
+    mode: "autogrow",
+    fieldSizingContent: true,
+    userPseudoValidation: true,
+    parentHasHighlight: true,
+    minHeightRem: 3.5,
+    maxHeightRem: 12,
+    accentColor: "#10B981",
+    caretColor: "#6366F1",
+  },
+  {
+    id: "zero-annoyance-email",
+    name: ":user-invalid Signup Field",
+    mode: "validation",
+    fieldSizingContent: true,
+    userPseudoValidation: true,
+    parentHasHighlight: true,
+    minHeightRem: 2.75,
+    maxHeightRem: 8,
+    accentColor: "#10B981",
+    caretColor: "#10B981",
+  },
+  {
+    id: "parent-has-card",
+    name: ":has(:user-invalid) Form Group",
+    mode: "parent-has",
+    fieldSizingContent: true,
+    userPseudoValidation: true,
+    parentHasHighlight: true,
+    minHeightRem: 4,
+    maxHeightRem: 14,
+    accentColor: "#6366F1",
+    caretColor: "#6366F1",
+  },
+];

@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-apple: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Helvetica Neue", system-ui, sans-serif;
+  --font-apple-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  --canvas: #f5f7f6;
+  --surface: #ffffff;
+  --surface-muted: #ecf1ee;
+  --border: #dce4df;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --emerald: #10b981;
+  --indigo: #6366f1;
+}
+
+html.dark {
+  --canvas: #0b0f10;
+  --surface: #12181a;
+  --surface-muted: #192225;
+  --border: #243034;
+  --ink: #f1f5f9;
+  --ink-muted: #94a3b8;
+  --emerald: #34d399;
+  --indigo: #818cf8;
+}
+
+.apple-font {
+  font-family: var(--font-apple);
+}
+
+.apple-mono {
+  font-family: var(--font-apple-mono);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.mint-dots {
+  background-image: radial-gradient(circle, rgba(16, 185, 129, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@keyframes fieldShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.field-wordmark {
+  background: linear-gradient(
+    115deg,
+    #0f172a 0%,
+    #10b981 35%,
+    #6366f1 68%,
+    #0f172a 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fieldShimmer 8s ease-in-out infinite;
+}
+
+html.dark .field-wordmark {
+  background: linear-gradient(
+    115deg,
+    #f1f5f9 0%,
+    #34d399 35%,
+    #818cf8 68%,
+    #f1f5f9 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
